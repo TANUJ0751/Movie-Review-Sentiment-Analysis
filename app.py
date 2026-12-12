@@ -12,7 +12,7 @@ vectorizer=load('vectorizer.joblib')
 #Streamlit app
 st.title("Movie Review Sentiment Analysis App")
 st.write("This app uses a Random Forest Classifier to predict the sentiment of a movie review.")
-st.write("Created and Developed by Tanuj jain")
+st.caption("Created by Tanuj Jain | [Website](https://tanujs.in) | [GitHub](https://github.com/TANUJ0751) | [LinkedIn](https://www.linkedin.com/in/tanujjainprofile)")
 
 #input Field
 user_input=st.text_area("Enter Your Review : ","")
